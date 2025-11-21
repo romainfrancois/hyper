@@ -1,10 +1,17 @@
 Package: hyper
 Title: Create Hyper Lapse Videos
 Version: 0.0.0
-Authors@R:c(
-  person("Romain", "François", email = "romain@tada.science", role = c("aut", "cre"))
+Authors@R: c(
+    person("Romain", "François", email = "romain@tada.science", role = c("aut", "cre"))
+  )
 Description: Creates hyper lapse videos from a folder of images.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Imports: 
+    av,
+    cli,
+    exifr,
+    glue, 
+    fs
