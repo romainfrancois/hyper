@@ -15,3 +15,5 @@ Imports:
     exifr,
     glue, 
     fs
+URL: https://github.com/romainfrancois/hyper
+BugReports: https://github.com/romainfrancois/hyper/issues
